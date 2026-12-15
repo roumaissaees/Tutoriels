@@ -92,7 +92,7 @@
                                 <small class="badge-special">⭐ À la une</small>
                             <?php endif; ?>
                             <h3><a href="article.php?id=<?= $article['id'] ?>"><?= htmlspecialchars($article['titre']) ?></a></h3>
-                            <p><?= htmlspecialchars(mb_substr($article['contenu'], 0, 100)) ?>...</p>
+                            <p><?= htmlspecialchars(substr($article['contenu'], 0, 100)) ?>...</p>
                             <div class="carte-meta">
                                 <span><?= date('d M Y', strtotime($article['date_creation'])) ?></span>
                                 <span>5 min</span>
